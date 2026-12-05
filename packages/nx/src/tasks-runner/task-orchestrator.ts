@@ -1437,6 +1437,7 @@ export class TaskOrchestrator {
         );
       }
 
+      console.log(`Waiting for ${task.id} in another nx process`);
       const runningTask = new SharedRunningTask(
         this.runningTasksService,
         task.id
